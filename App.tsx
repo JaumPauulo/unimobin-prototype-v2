@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Page, Course, Notification } from './types';
 import Header from './components/Header';
 import Breadcrumbs from './components/Breadcrumbs';
@@ -299,6 +300,7 @@ const App: React.FC = () => {
           </div>
         </footer>
       )}
+      <SpeedInsights />
     </div>
   );
 };
